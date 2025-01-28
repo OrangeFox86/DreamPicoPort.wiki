@@ -3,7 +3,6 @@ DreamcastControllerUsb offers VMU LCD and Rumble support using [Flycast](https:/
 Demo: https://youtu.be/Nj4dRMZ_jB0
 
 ## General Disclaimer
-
 Proceed at your own risk! I am not liable for any damage that may occur due to the use of any provided schematics, firmware, or any other recommendations made within this project (see [LICENSE.md](https://github.com/OrangeFox86/DreamcastControllerUsbPico/blob/main/LICENSE.md)). There is risk of damage to any attached hardware (ex: USB port, Dreamcast peripheral, or Dreamcast) if circuitry is improperly handled.
 
 ## Step 1: Hardware Setup
@@ -20,10 +19,15 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 - Download the latest [dev-build of Flycast](https://flyinghead.github.io/flycast-builds/)
 - Startup Flycast
 - Plugin the microcontroller with at least one controller connected. VMU LCD should show a stylized VMU, and the Rumble pack should vibrate. If not, go back to Step 1
-- You are done! Fire up a game, and enjoy VMU LCD and Rumble support
-- If this isn't working and you verified Step 1, go to check Step 3
+- You are done! Fire up a game, and enjoy VMU LCD and Rumble support. Make sure to check the Usage Notes
+- If this isn't working and you verified Step 1, go to Troubleshooting
 
-## Step 3: Troubleshooting
+## Usage Notes
+- VMUs can not be used for actual savegames during emulation; However, VMU binary files can be copied over to/from the VMU: When plugged in, the VMU will show up as a removable drive
+- Controllers need to be reconnected if devices (e.g., VMU/Rumble pack) are added to the controller
+- Games need to be restarted, or a savestate needs to be loaded, if a Controller is reconnected
+
+## Troubleshooting
 - Issue 1: VMU LCD and / or Rumble are not working
     - Make sure to check Step 1 again, and verify hardware functionality
     - If you are on Linux, try starting Flycast with superuser permissions
@@ -42,8 +46,3 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 - Issue 2: Stick/Buttons/Triggers are not working
     - In Flycast, open `Settings -> Controls`. Click `Map` next to `Dreamcast Controller USB`
     - Map the missing Stick/Buttons/Triggers
-
-## Additional notes
-
-- VMUs can not be used for actual savegames during emulation
-- However, VMU binary files can be copied over to/from the VMU: When plugged in, the VMU contents will show up as a removable drive

@@ -23,7 +23,10 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 - If this isn't working and you verified Step 1, go to Troubleshooting
 
 ## Usage Notes
-- VMUs can not be used for actual savegames during emulation; However, VMU binary files can be copied over to/from the VMU: When plugged in, the VMU will show up as a removable drive
+- VMUs can not be used for actual savegames during emulation; However, VMU binary files can be copied over to/from the VMU
+     - When plugged in, the VMU will show up as a removable drive
+     - Find the *.bin file that you want to overwrite your VMU memory with, rename it to vmu0.bin, and then drag and drop it into the removable drive
+     - You can now enjoy any VMU game, e.g., Chao Adventure, on the go!
 - Controllers need to be reconnected if devices (e.g., VMU/Rumble pack) are added to the controller
 - Games need to be restarted, or a savestate needs to be loaded, if a Controller is reconnected
 

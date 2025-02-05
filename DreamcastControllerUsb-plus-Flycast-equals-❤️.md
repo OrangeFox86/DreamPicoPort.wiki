@@ -1,5 +1,7 @@
 DreamcastControllerUsb offers VMU LCD and Rumble support using [Flycast](https://github.com/flyinghead/flycast) on Windows, MacOS and Linux.
 
+![IMG_3281_sm](https://github.com/user-attachments/assets/c192ab63-8f83-47c5-ac8a-e9a331e95b74)
+
 Demo: https://youtu.be/Nj4dRMZ_jB0
 
 ## General Disclaimer

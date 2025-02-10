@@ -1,0 +1,1 @@
+The HowTo was moved to the [Flycast Wiki](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamcastControllerUSB-support)

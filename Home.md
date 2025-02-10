@@ -1,4 +1,4 @@
-Welcome to the DreamcastControllerUsbPico wiki!
+Welcome to the DreamPort wiki!
 
 Topics:
-- [DreamcastControllerUsb + Flycast = ❤️](https://github.com/OrangeFox86/DreamcastControllerUsbPico/wiki/DreamcastControllerUsb-plus-Flycast-equals-❤%EF%B8%8F)
+- [DreamPort + Flycast = ❤️](https://github.com/OrangeFox86/DreamPort/wiki/DreamPort-plus-Flycast-equals-❤%EF%B8%8F)

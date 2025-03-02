@@ -3,6 +3,7 @@ Welcome to the DreamPicoPort wiki!
 Resources:
 - [Project README](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreampicoport-formally-dreamcastcontrollerusbpico)
 - [HowTo: DreamPicoPort + Flycast](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support)
+- [Demo: Dreamcast shell running Flycast with DreamPicoPort](https://youtu.be/cNRGM1di1Js)
 - [Using Dreamcast Controllers on a PC](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode)
 - [Using DualShock 4 Controllers on a Dreamcast](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-client-mode)
 - [Maple Bus Implementation](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#maple-bus-implementation)

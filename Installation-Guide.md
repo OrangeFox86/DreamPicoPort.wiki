@@ -29,4 +29,21 @@ Client mode is used to connect a PS4 controller to a Dreamcast.
 
 **NOTE: This mode is a proof-of-concept, so it should not be considered fully-featured or completely working.**
 
+## Plug Reference
+
+The host mode configuration requires a Dreamcast controller plug. You may harvest this from a Dreamcast controller extension cable or from the plug of a Dreamcast controller.
+
+![DC-Plug-small](https://github.com/user-attachments/assets/46ca5b9c-a721-4382-8bf6-55d851188a00)
+
+## Simple Configuration
+This simple configuration directly ties the GPIO to the connected Dreamcast controller. This makes things more accessible to DIYers, but it has some drawbacks:
+- This is insufficient fault protection for faulty/invalid firmware or faulty controllers
+- The RP2040/RP2350 doesn't have over-voltage tolerant inputs, so accidental shorting to the 5V line will cause damage
+- Hot-swapping should be avoided
+
+<TODO: add details>
+
+## Safe Configuration
+This option completely isolates the Maple Bus I/O from the RP2040/RP2350 at the expense of being more complex and less accessible to DIYers. I highly recommend this or something like this for any commercial application. The chip number `74LVC2T45DC` made by Texas Instruments or Nexperia (found on digikey.com or mouser.com) is a 2-bit bus transceiver which completely isolates I/O.
+
 <TODO: add details>

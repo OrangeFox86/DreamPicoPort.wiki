@@ -25,7 +25,7 @@ This simple configuration directly ties the GPIO to the connected Dreamcast cont
 - The RP2040/RP2350 doesn't have over-voltage tolerant inputs, so accidental shorting to the 5V line will cause damage
 - Hot-swapping should be avoided
 
-![DreamPicoPort - Host Mode drawio](https://github.com/user-attachments/assets/6148bb17-9c36-4895-b410-65e1f47076d9)
+![DreamPicoPort - Host Mode drawio](https://github.com/user-attachments/assets/bf51cf88-ec8c-4a6e-a2f2-96f6d58c1f5f)
 
 ## Safe Configuration
 This option completely isolates the Maple Bus I/O from the RP2040 at the expense of being more complex and less accessible to DIYers. I highly recommend this or something like this for any commercial application. Select a 2-bit bus transceiver which satisfies the following.

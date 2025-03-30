@@ -9,7 +9,7 @@ Host mode is used to connect Dreamcast controllers and other peripherals to a PC
 ## Socket Reference
 The host mode configuration requires a Dreamcast controller socket. You may harvest this from a Dreamcast controller extension cable or from the socket assembly from a Dreamcast.
 
-![DC-Socket-pic-sm](https://github.com/user-attachments/assets/4e6611d4-89fd-404b-9bfb-ccb20e39c026)
+![DC-Socket-pic-sm](https://github.com/user-attachments/assets/48a82974-ccd0-4170-a878-ebdd52ce5282)
 
 ## Simple Configuration
 This simple configuration directly ties the GPIO to the connected Dreamcast controller. This makes things more accessible to DIYers, but it has some drawbacks:

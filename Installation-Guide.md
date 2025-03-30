@@ -56,15 +56,17 @@ This option completely isolates the Maple Bus I/O from the RP2040/RP2350 at the 
 
 Each [release](https://github.com/OrangeFox86/DreamPicoPort/releases) will contain multiple uf2 files as described below. Please note that the LED will not be functional if any of the W variants of the hardware is used.
 
-- **host-1p.uf2**: Host mode configuration, only `P1` active (compatible with pico, pico-w, and RP2040-Zero)
-- **host-2p.uf2**: Host mode configuration, `P1` and `P2` active (compatible with pico, pico-w, and RP2040-Zero)
-- **host-4p.uf2**: Host mode configuration, `P1`, `P2`, `P3`, and `P4` active (compatible with pico and pico-w)
-- **zero_host-4p.uf2**: Host mode configuration similar to the above, but `P3` outputs are moved to gpio 2 & 3, and `P4` outputs are moved to gpio 4 & 5 (compatible with RP2040-Zero)
-- **pico2_host-1p.uf2**: Host mode configuration, only `P1` active (compatible with pico2 and pico2-w)
-- **pico2_host-2p.uf2**: Host mode configuration, `P1` and `P2` active (compatible with pico2 and pico2-w)
-- **pico2_host-4p.uf2**: Host mode configuration, `P1`, `P2`, `P3`, and `P4` active (compatible with pico2 and pico2-w)
-- **client-with-usb-host.uf2**: Client mode configuration supporting a single Dualshock4 controller connected to the USB port (compatible with pico, pico-w, and RP2040-Zero)
-- **pico2_client-with-usb-host.uf2**: Client mode configuration supporting a single Dualshock4 controller connected to the USB port (compatible with pico2 and pico2-w)
+| Binary  | Hardware Mode | Compatibility | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| **host-1p.uf2** | Host | pico, pico-w, and RP2040-Zero | only `A` active |
+| **host-2p.uf2** | Host | pico, pico-w, and RP2040-Zero | `A` and `B` active |
+| **host-4p.uf2** | Host | pico and pico-w | `A`, `B`, `C`, and `D` active |
+| **zero_host-4p.uf2** | Host | RP2040-Zero | Host mode configuration similar to the above, but `C` outputs are moved to gpio 2 & 3, and `D` outputs are moved to gpio 4 & 5 |
+| **pico2_host-1p.uf2** | Host | pico2 and pico2-w | only `A` active |
+| **pico2_host-2p.uf2** | Host | pico2 and pico2-w | `A` and `B` active |
+| **pico2_host-4p.uf2** | Host | pico2 and pico2-w | `A`, `B`, `C`, and `D` active |
+| **client-with-usb-host.uf2** | Client | pico, pico-w, and RP2040-Zero | supporting a single Dualshock4 controller connected to the USB port |
+| **pico2_client-with-usb-host.uf2** | Client | pico2 and pico2-w | supporting a single Dualshock4 controller connected to the USB port |
 
 # Loading the UF2 Binary
 

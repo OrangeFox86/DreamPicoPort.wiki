@@ -27,7 +27,7 @@ This option completely isolates the Maple Bus I/O from the RP2040 at the expense
 
 The chip number `74LVC2T45DC` made by Texas Instruments or Nexperia satisfies these requirements (found on digikey.com or mouser.com).
 
-<TODO: add details>
+![Copy of DreamPicoPort - Safe Host Mode drawio](https://github.com/user-attachments/assets/0f06c93a-5097-499a-a230-d0bfe3ff136c)
 
 # For Client Mode
 Client mode is used to connect a PS4 controller to a Dreamcast. 

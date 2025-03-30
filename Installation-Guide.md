@@ -47,3 +47,21 @@ This simple configuration directly ties the GPIO to the connected Dreamcast cont
 This option completely isolates the Maple Bus I/O from the RP2040/RP2350 at the expense of being more complex and less accessible to DIYers. I highly recommend this or something like this for any commercial application. The chip number `74LVC2T45DC` made by Texas Instruments or Nexperia (found on digikey.com or mouser.com) is a 2-bit bus transceiver which completely isolates I/O.
 
 ![DreamPicoPort - Safe Client Mode drawio](https://github.com/user-attachments/assets/59a43c80-6d00-4df8-9863-0443ba1457ab)
+
+# Selecting the Appropriate Binary
+
+Each [release](https://github.com/OrangeFox86/DreamPicoPort/releases) will contain multiple uf2 files as described below. Please note that the LED will not be functional if any of the W variants of the hardware is used.
+
+- **host-1p.uf2**: Host mode configuration, only `P1` active (compatible with pico, pico-w, and RP2040-Zero)
+- **host-2p.uf2**: Host mode configuration, `P1` and `P2` active (compatible with pico, pico-w, and RP2040-Zero)
+- **host-4p.uf2**: Host mode configuration, `P1`, `P2`, `P3`, and `P4` active (compatible with pico and pico-w)
+- **zero_host-4p.uf2**: Host mode configuration similar to the above, but `P3` outputs are moved to gpio 2 & 3, and `P4` outputs are moved to gpio 4 & 5 (compatible with RP2040-Zero)
+- **pico2_host-1p.uf2**: Host mode configuration, only `P1` active (compatible with pico2 and pico2-w)
+- **pico2_host-2p.uf2**: Host mode configuration, `P1` and `P2` active (compatible with pico2 and pico2-w)
+- **pico2_host-4p.uf2**: Host mode configuration, `P1`, `P2`, `P3`, and `P4` active (compatible with pico2 and pico2-w)
+- **client-with-usb-host.uf2**: Client mode configuration supporting a single Dualshock4 controller connected to the USB port (compatible with pico, pico-w, and RP2040-Zero)
+- **pico2_client-with-usb-host.uf2**: Client mode configuration supporting a single Dualshock4 controller connected to the USB port (compatible with pico2 and pico2-w)
+
+# Loading the UF2 Binary
+
+Hold the BOOTSEL button on the Pico while plugging the USB connection into your PC. A drive with a FAT partition labeled RPI-RP2 should pop up on your system. Open this drive, and then copy the desired uf2 file for either host or client operation here. The Pico should then automatically load the binary into flash and run it. For more information, refer to the official [Raspberry Pi Pico documentation](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#documentation).

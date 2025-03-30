@@ -20,14 +20,9 @@ This simple configuration directly ties the GPIO to the connected Dreamcast cont
 ![DreamPicoPort - Host Mode drawio](https://github.com/user-attachments/assets/785db594-a36d-4093-a5d1-63d7932daf27)
 
 ## Safe Configuration
-This option completely isolates the Maple Bus I/O from the RP2040 at the expense of being more complex and less accessible to DIYers. I highly recommend this or something like this for any commercial application. Select a 2-bit bus transceiver which satisfies the following.
+This option completely isolates the Maple Bus I/O from the RP2040/RP2350 at the expense of being more complex and less accessible to DIYers. I highly recommend this or something like this for any commercial application. The chip number `74LVC2T45DC` made by Texas Instruments or Nexperia (found on digikey.com or mouser.com) is a 2-bit bus transceiver which completely isolates I/O.
 
-- Must support at least 50 mA on each output
-- Must NOT have latched outputs
-
-The chip number `74LVC2T45DC` made by Texas Instruments or Nexperia satisfies these requirements (found on digikey.com or mouser.com).
-
-![Copy of DreamPicoPort - Safe Host Mode drawio](https://github.com/user-attachments/assets/0f06c93a-5097-499a-a230-d0bfe3ff136c)
+![Copy of DreamPicoPort - Safe Host Mode drawio](https://github.com/user-attachments/assets/bbf093fb-ca07-48e2-853b-33a7f5e70711)
 
 # For Client Mode
 Client mode is used to connect a PS4 controller to a Dreamcast. 

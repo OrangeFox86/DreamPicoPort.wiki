@@ -42,7 +42,7 @@ The host mode configuration requires a Dreamcast controller plug. You may harves
 
 ## Simple Configuration
 This simple configuration directly ties the GPIO to the connected Dreamcast controller. This makes things more accessible to DIYers, but it has some drawbacks:
-- This is insufficient fault protection for faulty/invalid firmware or faulty controllers
+- This is insufficient fault protection for faulty/invalid firmware or faulty Dreamcast
 - The RP2040/RP2350 doesn't have over-voltage tolerant inputs, so accidental shorting to the 5V line will cause damage
 - Hot-swapping should be avoided
 

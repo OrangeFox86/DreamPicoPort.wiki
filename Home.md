@@ -7,5 +7,5 @@ Resources:
 - [HowTo: DreamPicoPort with original Dreamcast Controller Board](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-with-original-Dreamcast-Controller-Board)
 - [Demo: Dreamcast shell running Flycast with DreamPicoPort](https://youtu.be/cNRGM1di1Js)
 - [Using Dreamcast Controllers on a PC](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-host-mode)
-- [Using DualShock 4 Controllers on a Dreamcast](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-host-mode)
+- [Using DualShock 4 Controllers on a Dreamcast](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-client-mode)
 - [Maple Bus Implementation](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#maple-bus-implementation)

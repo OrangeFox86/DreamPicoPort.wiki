@@ -47,12 +47,12 @@ This simple configuration directly ties the GPIO to the connected Dreamcast cont
 - The RP2040/RP2350 doesn't have over-voltage tolerant inputs, so accidental shorting to the 5V line will cause damage
 - Hot-swapping should be avoided
 
-![DreamPicoPort - Simple Client Mode drawio](https://github.com/user-attachments/assets/7d23ccd2-701c-4775-95d9-2f5f34d601f5)
+![DreamPicoPort - Simple Client Mode drawio](https://github.com/user-attachments/assets/10cd5f72-9f12-4058-9229-e201e843ec78)
 
 ## Safe Configuration
 This option completely isolates the Maple Bus I/O from the RP2040/RP2350 at the expense of being more complex and less accessible to DIYers. I highly recommend this or something like this for any commercial application. The chip number `74LVC2T45DC` made by Texas Instruments or Nexperia (found on digikey.com or mouser.com) is a 2-bit bus transceiver which completely isolates I/O.
 
-![DreamPicoPort - Safe Client Mode drawio](https://github.com/user-attachments/assets/59a43c80-6d00-4df8-9863-0443ba1457ab)
+![DreamPicoPort - Safe Client Mode drawio](https://github.com/user-attachments/assets/4cfbb9e4-d7b6-42ef-9da9-c0afbf7ac352)
 
 # Selecting the Appropriate Binary
 

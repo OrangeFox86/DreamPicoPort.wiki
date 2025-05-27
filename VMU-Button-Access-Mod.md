@@ -9,10 +9,10 @@ https://makerworld.com/en/models/1431392-modified-dreamcast-controller-vmu-bezel
 
 2. Set aside the controller board and buttons.
 
-3. Remove the VMU bezel by holding the bezel with one hand and the rest of the controller with the other as depicted below. In this picture, I am pulling slightly to the right while pushing the bottom of the bezel out with the tips of my fingers.
+3. Remove the VMU bezel by holding the bezel with one hand and the rest of the controller with the other as depicted below. In this picture, I am pulling slightly to the right while pushing the bottom of the bezel out with the tips of my fingers. 
 ![image](https://github.com/user-attachments/assets/d9a5f311-f1e9-411f-b23a-92ba3153d115)
 
-With enough force, the bottom snap of the VMU bezel should release.
+4. With enough force, the bottom snap of the VMU bezel should release.
 ![image](https://github.com/user-attachments/assets/2cf5e6f4-16c7-461b-b706-841738fe7560)
 
 # Assembling the Printed Bezel Mod

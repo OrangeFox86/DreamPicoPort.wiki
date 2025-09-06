@@ -68,7 +68,7 @@ Each [release](https://github.com/OrangeFox86/DreamPicoPort/releases) will conta
 | **client-with-usb-host.uf2\*** | Client | pico, pico-w, and RP2040-Zero | supporting a single Dualshock4 controller connected to the USB port |
 | **pico2_client-with-usb-host.uf2\*** | Client | pico2 and pico2-w | supporting a single Dualshock4 controller connected to the USB port |
 
-* Client mode is no longer deployed in new releases. Last deployed release is [Version 1.01](https://github.com/OrangeFox86/DreamPicoPort/releases/tag/v1.01).
+*Client mode is no longer deployed in new releases. Last deployed release is [Version 1.01](https://github.com/OrangeFox86/DreamPicoPort/releases/tag/v1.01).
 
 # Loading the UF2 Binary
 

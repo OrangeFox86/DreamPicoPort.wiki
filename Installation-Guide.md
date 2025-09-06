@@ -62,16 +62,16 @@ Each [release](https://github.com/OrangeFox86/DreamPicoPort/releases) will conta
 
 | Binary  | Hardware Mode | Compatibility | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **host-1p.uf2** | Host | pico, pico-w, and RP2040-Zero | only `A` active |
-| **host-2p.uf2** | Host | pico, pico-w, and RP2040-Zero | `A` and `B` active |
-| **host-4p.uf2** | Host | pico and pico-w | `A`, `B`, `C`, and `D` active |
-| **zero_host-4p.uf2** | Host | RP2040-Zero | Host mode configuration similar to the above, but `C` outputs are moved to gpio 2 & 3, and `D` outputs are moved to gpio 4 & 5 |
-| **pico2_host-1p.uf2** | Host | pico2 and pico2-w | only `A` active |
-| **pico2_host-2p.uf2** | Host | pico2 and pico2-w | `A` and `B` active |
-| **pico2_host-4p.uf2** | Host | pico2 and pico2-w | `A`, `B`, `C`, and `D` active |
+| **host.uf2** | Host | pico, pico-w, and RP2040-Zero |  |
+| **zero_host.uf2** | Host | RP2040-Zero | Host mode configuration similar to the above, but `C` outputs are moved to gpio 2 & 3, and `D` outputs are moved to gpio 4 & 5 |
+| **pico2_host.uf2** | Host | pico2 and pico2-w |  |
 | **client-with-usb-host.uf2** | Client | pico, pico-w, and RP2040-Zero | supporting a single Dualshock4 controller connected to the USB port |
 | **pico2_client-with-usb-host.uf2** | Client | pico2 and pico2-w | supporting a single Dualshock4 controller connected to the USB port |
 
 # Loading the UF2 Binary
 
 Hold the BOOTSEL button on the Pico while plugging the USB connection into your PC. A drive with a FAT partition labeled RPI-RP2 should pop up on your system. Open this drive, and then copy the desired uf2 file for either host or client operation here. The Pico should then automatically load the binary into flash and run it. For more information, refer to the official [Raspberry Pi Pico documentation](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#documentation).
+
+# Accessing Settings
+
+After the Pico is loaded with the firmware, settings may be changed through the settings page [here](https://orangefox86.github.io/DreamPicoPort/webusb/). To operate correctly, version 1.2.0 of firmware must be loaded and the page must be opened using a Chromium-based browser such as Chrome, Edge, Opera, or Brave.

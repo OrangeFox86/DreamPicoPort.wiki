@@ -76,4 +76,4 @@ Hold the BOOTSEL button on the Pico while plugging the USB connection into your 
 
 # Accessing Settings for Host Mode
 
-After the Pico is loaded with host-mode firmware, settings may be changed through the settings page [here](https://orangefox86.github.io/DreamPicoPort/webusb/). To operate correctly, version 1.2.0 of firmware must be loaded and the page must be opened using a Chromium-based browser such as Chrome, Edge, Opera, or Brave.
+After the Pico is loaded with host-mode firmware, settings may be changed through the settings page [here](https://orangefox86.github.io/DreamPicoPort/webusb/). To operate correctly, version 1.2.0 of firmware must be loaded, and the page must be opened using a Chromium-based browser such as Chrome, Edge, Opera, or Brave.

@@ -16,7 +16,7 @@ This simple configuration directly ties the GPIO to the connected Dreamcast cont
 - The RP2040/RP2350 doesn't have over-voltage tolerant inputs, so accidental shorting to the 5V line will cause damage
 - Hot-swapping should be avoided
 
-If the pico is destroyed due to a fault, you know how to fix it yourself, and the pico is relatively cheap. This is why I believe this simple configuration is just fine for DIYers.
+In the unlikely event that the pico is destroyed due to a fault, you know how to fix it yourself, and the pico is relatively cheap. This is why I believe this simple configuration is just fine for DIYers.
 
 ![DreamPicoPort - Host Mode drawio](https://github.com/user-attachments/assets/785db594-a36d-4093-a5d1-63d7932daf27)
 

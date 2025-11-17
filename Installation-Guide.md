@@ -16,12 +16,14 @@ This simple configuration directly ties the GPIO to the connected Dreamcast cont
 - The RP2040/RP2350 doesn't have over-voltage tolerant inputs, so accidental shorting to the 5V line will cause damage
 - Hot-swapping should be avoided
 
+If the pico is destroyed due to a fault, you know how to fix it yourself, and the pico is relatively cheap. This is why I believe this simple configuration is just fine for DIYers.
+
 ![DreamPicoPort - Host Mode drawio](https://github.com/user-attachments/assets/785db594-a36d-4093-a5d1-63d7932daf27)
 
 ## Safe Configuration
 This option completely isolates the Maple Bus I/O from the RP2040/RP2350 at the expense of being more complex and less accessible to DIYers. I highly recommend this or something like this for any commercial application. The chip number `74LVC2T45DC` made by Texas Instruments or Nexperia (found on digikey.com or mouser.com) is a 2-bit bus transceiver which completely isolates I/O.
 
-Why is this important for a commercial application? Because I believe in robust designs that can withstand most common fault modes. Imagine your cat/dog/etc chewing on your Dreamcast controller cable, shorting the +5V wire to SDCK-A or SDCK-B. If the simple configuration was used, those I/O on your RP2040/RP2350 are now fried. However, the `74LVC2T45DC` is 5V-tolerant, so the circuit will continue functioning properly after the controller cable is repaired. This configuration can also withstand most abuse due to incorrect or malfunctioning firmware. This doesn't so much matter if you're building this yourself. If the pico is destroyed due to a fault, you know how to fix it yourself. This is why the DIY solution is just fine for those scenarios.
+Why is this important for a commercial application? Because I believe in robust designs that can withstand most common fault modes. Imagine your cat/dog/etc chewing on your Dreamcast controller cable, shorting the +5V wire to SDCK-A or SDCK-B. If the simple configuration was used, those I/O on your RP2040/RP2350 are now fried. However, the `74LVC2T45DC` is 5V-tolerant, so the circuit will continue functioning properly after the controller cable is repaired. This configuration can also withstand most abuse due to incorrect or malfunctioning firmware. 
 
 ![DreamPicoPort - Safe Host Mode drawio](https://github.com/user-attachments/assets/89846ba2-3104-45a2-9e2c-c5cab8cd70d4)
 

@@ -1,6 +1,6 @@
-<img width="250" height="497" alt="image" src="https://github.com/user-attachments/assets/ca2601ed-9fd0-4ec1-b366-51bfe3113310" />
-<img width="458" height="473" alt="image" src="https://github.com/user-attachments/assets/4e0b4eda-ea9f-4969-9a72-fe0028220b1a" />
-<img width="329" height="524" alt="image" src="https://github.com/user-attachments/assets/17480fd9-234a-4fbb-880c-32ad40753289" />
+<img width="250" height="497" alt="image" src="https://github.com/user-attachments/assets/d85d3705-9dcf-44c4-ab85-3598f124c677" />
+<img width="458" height="473" alt="image" src="https://github.com/user-attachments/assets/f75d4f3f-c770-410c-b53c-90dbe91e55a4" />
+<img width="329" height="524" alt="image" src="https://github.com/user-attachments/assets/a6d56390-372c-43c2-8487-075c12e08156" />
 
 # Updating Firmware
 1. Visit https://github.com/OrangeFox86/DreamPicoPort/releases1

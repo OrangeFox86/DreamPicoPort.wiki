@@ -7,7 +7,7 @@
 2. Download the latest host.uf2 file
 3. If the Dream Pico Port is connected to the PC, unplug it
 4. Hold the program button while plugging in the Dream Pico Port to the PC
-5. Drag and drop the host.uf2 file to the RPI-RP2 drive that should pop up, programming should take less than 10 seconds to complete
+5. Drag and drop the host.uf2 file to the RPI-RP2 drive that should pop up; programming should take less than 10 seconds to complete
 
 # Using with Flycast
 Follow the instructions [here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support). You may ignore hardware setup.

@@ -1,5 +1,7 @@
 DIY case files may be found [here](https://github.com/OrangeFox86/DreamPicoPort/tree/main/3d_objects).
 
+<img width="732" height="387" alt="image" src="https://github.com/user-attachments/assets/2877fd24-2965-4629-b296-188886329c9f" />
+
 # PCB
 These cases were designed to use this project's [PCB](https://github.com/OrangeFox86/DreamPicoPort/tree/main/pcb). If this PCB cannot be obtained, a dummy board is included in the 3D objects so that a raw pico may be used instead.
 

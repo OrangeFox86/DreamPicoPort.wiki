@@ -13,19 +13,19 @@ This case is designed to encapsulate aftermarket Dreamcast connectors. Most new 
 <img width="672" height="485" alt="image" src="https://github.com/user-attachments/assets/feca3648-da49-4741-b18a-51facabe016a" />
 
 # Assembly
-1. Solder components to the Pico, and then slide it into place
+1. Solder components to the Pico, and then slide it into the case bottom as depicted below
 
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/6089a997-8ca7-4821-af53-d66a02ae9de4" />
 
-2. Slide the Dreamcast connectors into place
+2. Slide the Dreamcast connectors into place as depicted below
 
 <img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/6eb3979c-61eb-434b-b009-85ea8cb92c15" />
 
-3. Snap on the bottom connector plate
+3. Snap on the bottom connector plate as depicted below
 
 <img width="559" height="416" alt="image" src="https://github.com/user-attachments/assets/769f8e12-02ef-4b15-8cc6-746e7d13cda1" />
 
-4. Snap the connector assembly to the case bottom
+4. Snap the connector assembly to the case bottom as depicted below
 
 <img width="526" height="389" alt="image" src="https://github.com/user-attachments/assets/678c60f6-ca45-47b6-86f4-fb0c8955b707" />
 

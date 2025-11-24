@@ -8,7 +8,7 @@ These cases were designed to use this project's [PCB](https://github.com/OrangeF
 <img width="406" height="524" alt="image" src="https://github.com/user-attachments/assets/69b72cae-b56a-461f-99a7-ba81a5f421e3" />
 
 # Harvesting Dreamcast Controller Connector
-This case is designed to encapsulate aftermarket Dreamcast connectors. Most new extension cables sold today use the same connector, so it may be harvested by breaking apart the extension cable like pictured below.
+This case is designed to encapsulate aftermarket Dreamcast connectors. Most new extension cables sold today use the same connector, so they may be harvested by breaking apart the extension cable like pictured below.
 
 <img width="672" height="485" alt="image" src="https://github.com/user-attachments/assets/feca3648-da49-4741-b18a-51facabe016a" />
 

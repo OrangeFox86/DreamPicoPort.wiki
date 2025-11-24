@@ -12,5 +12,24 @@ This case is designed to encapsulate aftermarket Dreamcast connectors. Most new 
 
 <img width="672" height="485" alt="image" src="https://github.com/user-attachments/assets/feca3648-da49-4741-b18a-51facabe016a" />
 
+# Assembly
+1. Solder components to the Pico, and then slide it into place
+
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/6089a997-8ca7-4821-af53-d66a02ae9de4" />
+
+2. Slide the Dreamcast connectors into place
+
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/6eb3979c-61eb-434b-b009-85ea8cb92c15" />
+
+3. Snap on the bottom connector plate
+
+<img width="559" height="416" alt="image" src="https://github.com/user-attachments/assets/769f8e12-02ef-4b15-8cc6-746e7d13cda1" />
+
+4. Snap the connector assembly to the case bottom
+
+<img width="526" height="389" alt="image" src="https://github.com/user-attachments/assets/678c60f6-ca45-47b6-86f4-fb0c8955b707" />
+
+5. Snap the case top onto the bottom (not pictured)
+
 # Share your Creation
 Feel free to share your creation in the [discussions](https://github.com/OrangeFox86/DreamPicoPort/discussions) page. I would love to see your work 😃 

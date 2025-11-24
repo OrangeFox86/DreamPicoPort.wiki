@@ -12,3 +12,5 @@ This case is designed to encapsulate aftermarket Dreamcast connectors. Most new 
 
 <img width="672" height="485" alt="image" src="https://github.com/user-attachments/assets/feca3648-da49-4741-b18a-51facabe016a" />
 
+# Share your Creation
+Feel free to share your creation in the [discussions](https://github.com/OrangeFox86/DreamPicoPort/discussions) page. I would love to see your work 😃 

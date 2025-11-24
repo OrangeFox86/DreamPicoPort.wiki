@@ -17,11 +17,11 @@ This case is designed to encapsulate aftermarket Dreamcast connectors. Most new 
 
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/6089a997-8ca7-4821-af53-d66a02ae9de4" />
 
-2. Slide the Dreamcast connectors into place as depicted below
+2. Slide the Dreamcast connectors into the top connector housing as depicted below
 
 <img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/6eb3979c-61eb-434b-b009-85ea8cb92c15" />
 
-3. Snap on the bottom connector plate as depicted below
+3. Snap on the bottom connector plate into the top connector housing as depicted below
 
 <img width="559" height="416" alt="image" src="https://github.com/user-attachments/assets/769f8e12-02ef-4b15-8cc6-746e7d13cda1" />
 

@@ -5,7 +5,7 @@ I created a [shop](https://orange-fox.square.site/s/shop) for those who don't ha
 <img alt="image" src="https://github.com/user-attachments/assets/a6d56390-372c-43c2-8487-075c12e08156" />
 
 # Updating Firmware
-1. Visit https://github.com/OrangeFox86/DreamPicoPort/releases1
+1. Visit https://github.com/OrangeFox86/DreamPicoPort/releases
 2. Download the latest host.uf2 file
 3. If the Dream Pico Port is connected to the PC, unplug it
 4. Hold the program button while plugging in the Dream Pico Port to the PC

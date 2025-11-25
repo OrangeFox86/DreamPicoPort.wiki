@@ -1,3 +1,5 @@
+I created a [shop](https://orange-fox.square.site/s/shop) for those who don't have the skill/resources/time to build their own device. This page is a quick start guide for those products. All software and designs are open-source under the [MIT license](https://github.com/OrangeFox86/DreamPicoPort/blob/main/LICENSE.md).
+
 <img alt="image" src="https://github.com/user-attachments/assets/f4719eb2-8362-43d9-8317-87ea57a75da0" />
 <img alt="image" src="https://github.com/user-attachments/assets/f75d4f3f-c770-410c-b53c-90dbe91e55a4" />
 <img alt="image" src="https://github.com/user-attachments/assets/a6d56390-372c-43c2-8487-075c12e08156" />

@@ -6,6 +6,8 @@ I selected VSYS instead of VBUS since this takes the +5V rail after the diode on
 # Total Current Draw
 In my own tests, I have measured less than 500 mA current draw with 4 fully-loaded controllers attached while all jump packs are activated using a 4-player version of this device. Also, the original Dreamcast controller port came with a 400 mA fuse, so it's a pretty safe bet that a standard USB port can handle 4 controllers at once as most computers can supply 500 mA on a single port. The supplied power is shared across all devices on the bus though, so an externally-powered USB hub may be needed in some circumstances.
 
+I think if having a jump pack activate makes this device malfunction, that means the jump pack is drawing more current/power than the connected USB port can handle. This is exactly what I noticed when I current-limited the 5 V supply. It wasn't enough to cause the USB device to reset, but it was enough to start causing the controller and peripherals to malfunction.
+
 # Regarding Resistors on Simple Configuration
 I wanted to at least provide a bit of fault protection on these data lines since the GPIO on RP2030 are a bit fragile. These resistors also block some voltage reflections, but I didn't notice any communication issues without these resistors in place. Any resistor value over 80-ohms started to affect communication for some controllers (mainly the arcade stick). This is why I settled on 50-ohms.
 

@@ -46,7 +46,7 @@ command="service udev restart && udevadm control --reload-rules && udevadm trigg
 SUBSYSTEM=="usb", ATTRS{idVendor}=="2e8a", ATTRS{idProduct}=="000c", MODE="0666", TAG+="uaccess"
 ```
 - Restart WSL if either of the above 2 files were written
-- Ensure the debugprobe is attached, see [[Dev-Notes#debugging-usb-hardware-in-wsl]]
+- Ensure the debugprobe is attached in WSL, see [[Dev-Notes#debugging-usb-hardware-in-wsl]]
 
 The following prerequisites are needed to run this in vscode
 - [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) extension

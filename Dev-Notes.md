@@ -19,7 +19,7 @@ I wanted to select a minimum value resistor such that if all 8 data lines experi
 The outputs of 74LVC2T45DC chips are limited to 50 mA. Therefore, I chose a slightly higher resistance here than the safe configuration in order to be below 50 mA during a fault at 3.3 V. A fault where the 5 V is shorted to a data line will technically go over the chip's rating, but the bus is normally high (at 3.3 V) and only transitions low for a tiny fraction of time while it's testing for the presence of a peripheral which results in an average current draw of about 25 mA. I've tested for this type of fault and noticed no damage. Damage could occur in a double-fault scenario where the 5 V supply line is shorted to a data line and there is a fault in the firmware (like incorrect firmware loaded).
 
 # Software Development Notes
-## Debugging in WSL
+## Debugging USB Hardware in WSL
 To attach a USB device such as the debugprobe, first execute the following in WSL.
 ```
 sudo modprobe vhci-hcd

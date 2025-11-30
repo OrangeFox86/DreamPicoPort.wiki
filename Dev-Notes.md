@@ -1,4 +1,4 @@
-This page is meant to keep track of design considerations made and some other software development notes.
+This page is meant to keep track of design considerations made and some other software development notes. This page is mostly meant for developers.
 
 # Hardware Considerations
 ## Input Voltage 
@@ -24,9 +24,14 @@ To attach a USB device such as the debugprobe, first execute the following in WS
 ```
 sudo modprobe vhci-hcd
 ```
-Then open a Powershell with admin priviledges and execute the following.
+Then open a Powershell with admin privileges and execute the following.
 ```
 usbipd list
 usbipd bind --busid <bus_id_in_list>
 usbipd wsl attach --busid <bus_id_in_list>
 ```
+
+## Prerequisites for Attaching the debugprobe
+The launch.json configuration named `"Pico Debug (Cortex-Debug)"` is setup to load and attach to the running firmware. The following prerequisites are needed to run this in vscode
+- [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) extension
+- gdb-multiarch: `sudo apt install gdb-multiarch`

@@ -32,6 +32,21 @@ usbipd wsl attach --busid <bus_id_in_list>
 ```
 
 ## Prerequisites for Attaching the debugprobe
-The launch.json configuration named `"Pico Debug (Cortex-Debug)"` is setup to load and attach to the running firmware. The following prerequisites are needed to run this in vscode
+The launch.json configuration named `"Pico Debug (Cortex-Debug)"` is setup to load and attach to the running firmware. 
+
+The following needs to be setup in WSL.
+- Enable systemd and start udev by editing `/etc/wsl.conf`:
+```
+[boot]
+systemd=true
+command="service udev restart && udevadm control --reload-rules && udevadm trigger"
+```
+- Add udev rule `/etc/udev/rules.d/99-picoprobe.rules`
+```
+SUBSYSTEM=="usb", ATTRS{idVendor}=="2e8a", ATTRS{idProduct}=="000c", MODE="0666", TAG+="uaccess"
+```
+- Ensure the debugprobe is attached using the `usbipd wsl attach ...` command
+
+The following prerequisites are needed to run this in vscode
 - [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) extension
 - gdb-multiarch: `sudo apt install gdb-multiarch`

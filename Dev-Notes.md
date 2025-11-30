@@ -34,7 +34,7 @@ usbipd wsl attach --busid <bus_id_in_list>
 ## Prerequisites for Attaching the debugprobe
 The launch.json configuration named `"Pico Debug (Cortex-Debug)"` is setup to load and attach to the running firmware. 
 
-The following needs to be setup in WSL.
+If WSL is being used, the following needs to be setup in the WSL instance.
 - Enable systemd and start udev by editing `/etc/wsl.conf`:
 ```
 [boot]
@@ -45,6 +45,7 @@ command="service udev restart && udevadm control --reload-rules && udevadm trigg
 ```
 SUBSYSTEM=="usb", ATTRS{idVendor}=="2e8a", ATTRS{idProduct}=="000c", MODE="0666", TAG+="uaccess"
 ```
+- Restart WSL if either of the above 2 files were written
 - Ensure the debugprobe is attached using the `usbipd wsl attach ...` command
 
 The following prerequisites are needed to run this in vscode

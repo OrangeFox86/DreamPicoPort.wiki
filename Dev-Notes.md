@@ -51,3 +51,4 @@ SUBSYSTEM=="usb", ATTRS{idVendor}=="2e8a", ATTRS{idProduct}=="000c", MODE="0666"
 The following prerequisites are needed to run this in vscode
 - [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) extension
 - gdb-multiarch: `sudo apt install gdb-multiarch`
+- openocd: `sudo apt install openocd`

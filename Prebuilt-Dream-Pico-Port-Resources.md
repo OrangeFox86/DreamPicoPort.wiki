@@ -15,7 +15,7 @@ I created a [shop](https://orange-fox.square.site/s/shop) for those who don't ha
 Follow the instructions [here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support). You may ignore hardware setup.
 
 # Accessing Settings & Reading/Writing VMU
-While the Dream Pico Port is connected, visit the settings page [here](https://orangefox86.github.io/DreamPicoPort/webusb/index.html) from a Chromium-based browser such as Chrome, Edge, Opera, or Brave.
+While the Dream Pico Port is connected, visit the settings page [here](https://orangefox86.github.io/DreamPicoPort/webusb/index.html) from a Chromium-based browser such as Chrome, Edge, Opera, or Brave. You may need to close flycast if it's open before selecting a device on this page.
 
 # Ribbon Variant
 See [here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-with-original-Dreamcast-Controller-Board) for an example of how to use the ribbon variant. The supplied ribbon cable is more flexible and longer which may help with placement in the case. However if it's desired, the ribbon cable within the Dreamcast may be used instead of the supplied one.

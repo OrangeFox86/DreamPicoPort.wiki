@@ -11,7 +11,7 @@ I created a [shop](https://orange-fox.square.site/s/shop) for those who don't ha
 4. Drag and drop the host.uf2 file to the RPI-RP2 drive that should pop up; programming should take less than 10 seconds to complete
 
 # Using with Flycast
-Follow the instructions [here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support). You may ignore hardware setup.
+Follow the instructions [here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support). You may ignore hardware setup. Note that the latest master branch of flycast should be used to get all of the proper controller bindings and use the latest DreamPicoPort-API.
 
 # Accessing Settings & Reading/Writing VMU
 Visit the settings page [here](https://orangefox86.github.io/DreamPicoPort/webusb/index.html) from a Chromium-based browser such as Chrome, Edge, Opera, or Brave. This page is able to communicate with the Dream Pico Port using WebUSB. You may need to close flycast if it's open before selecting a device on this page.

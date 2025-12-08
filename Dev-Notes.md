@@ -4,6 +4,8 @@ This page is meant to keep track of design considerations made and some other so
 ## Input Voltage 
 I selected VSYS instead of VBUS since this takes the +5V rail after the diode on the pico. This provides some protection against sending voltage spikes to the USB port, but it does cause a bit of voltage drop. The voltage drop across the diode is about 0.2V. I tested how low the input voltage can be with a standard DC controller with a VMU and PERFORMANCE jump pack. It seemed to tolerate input voltages from the USB port down to 4.5V. The VMU screen started to look washed out and VMU data access was problematic with an input voltage lower than this. USB ports should output at least 4.75V if it's adhering to the USB spec.
 
+I have noticed more issues with the cheap NAKI jump packs I have. They work better when the controller is getting its 5V directly from VBUS.
+
 ## Total Current Draw
 In my own tests, I have measured max of 570 mA current draw with 4 fully-loaded controllers attached while all jump packs are activated at full power using a 4-player version of this device (see stress test on [settings page](https://orangefox86.github.io/DreamPicoPort/webusb/)). The original Dreamcast controller port came with a 800 mA fuse, and USB 3.0 ports should be spec'd to supply at least 900 mA. The supplied power is shared across all devices on the bus though, so an externally-powered USB hub may be needed in some circumstances.
 

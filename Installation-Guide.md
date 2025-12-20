@@ -18,7 +18,7 @@ This simple configuration directly ties the GPIO to the connected Dreamcast cont
 
 In the unlikely event that the pico is destroyed due to a fault, you know how to fix it yourself because you built it, and the pico is relatively cheap. This is why I believe this simple configuration is just fine for DIYers. The resistors could even be omitted to make the implementation even more simple.
 
-![DreamPicoPort - Host Mode drawio](https://github.com/user-attachments/assets/785db594-a36d-4093-a5d1-63d7932daf27)
+![DreamPicoPort - Host Mode drawio](https://github.com/user-attachments/assets/b5515a1d-84c9-447b-8f85-03277623ac45)
 
 Note: VSYS is used in the above diagram to power the controllers, but VBUS may be used instead if you run into issues with powering jump packs. VBUS and VSYS may also be [safely shorted together](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-1-pico-datasheet.pdf?disposition=inline#%5B%7B%22num%22%3A23%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C115%2C695.106%2Cnull%5D).
 
@@ -27,7 +27,7 @@ This option completely isolates the Maple Bus I/O from the RP2040/RP2350 at the 
 
 Why is this important for a commercial application? Because I believe in robust designs that can withstand most common fault modes. Imagine your cat/dog/etc chewing on your Dreamcast controller cable, shorting the +5V wire to SDCK-A or SDCK-B. If the simple configuration was used, those I/O on your RP2040/RP2350 are now fried. However, the `74LVC2T45DC` is 5V-tolerant, so the circuit will continue functioning properly after the controller cable is repaired. This configuration can also withstand most abuse due to incorrect or malfunctioning firmware. 
 
-![DreamPicoPort - Safe Host Mode drawio](https://github.com/user-attachments/assets/89846ba2-3104-45a2-9e2c-c5cab8cd70d4)
+![DreamPicoPort - Safe Host Mode drawio](https://github.com/user-attachments/assets/caf582e9-cc83-45fb-9f39-1e5e4d7a94b9)
 
 Note: VSYS is used in the above diagram to power the controllers, but VBUS may be used instead if you run into issues with powering jump packs. VBUS and VSYS may also be [safely shorted together](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-1-pico-datasheet.pdf?disposition=inline#%5B%7B%22num%22%3A23%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C115%2C695.106%2Cnull%5D).
 

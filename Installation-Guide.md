@@ -32,6 +32,18 @@ Why is this important for a commercial application? Because I believe in robust 
 
 Note: VSYS is used in the above diagram to power the controllers, but VBUS may be used instead if you run into issues with powering jump packs. VBUS and VSYS may also be [safely shorted together](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-1-pico-datasheet.pdf?disposition=inline#%5B%7B%22num%22%3A23%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C115%2C695.106%2Cnull%5D).
 
+## OS Setup
+### Linux
+A udev rule is necessary on most Linux systems to grant access to this device. Execute the following on your system to add this rule.
+```bash
+echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="2f07", MODE="0666"' | sudo tee /etc/udev/rules.d/99-dreampicoport.rules
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+```
+You may need to remove and reinsert the pico board after doing this. Try rebooting Linux if you continue to experience connection issues.
+### All Other OSes
+No further setup is needed.
+
 ## Host Mode Tips
 
 - The LED on the W variants of the Pico board will not work with this project. On the standard Pico and Pico2 boards, the LED may be used for quick status - when connected to USB, it should remain on when no button is pressed on any controller and turn off once a button is pressed.

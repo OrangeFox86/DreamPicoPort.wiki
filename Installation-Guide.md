@@ -48,7 +48,7 @@ echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="2f07", MODE=
 sudo udevadm control --reload-rules
 sudo udevadm trigger
 ```
-You may need to remove and reinsert the pico board after doing this. Try rebooting Linux if you continue to experience connection issues.
+You may need to remove and reinsert the USB connection to the pico board after doing this. Try rebooting Linux if you continue to experience connection issues after applying the udev rule.
 ### All Other OSes
 No further setup is needed.
 

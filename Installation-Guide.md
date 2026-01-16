@@ -40,6 +40,7 @@ Note: VSYS is used in the above diagram to power the controllers, but VBUS may b
 - Using a powered USB hub may be helpful if the attached controllers are drawing too much power for your PC to handle
 
 ## OS Setup
+General support is confirmed for use with Windows, Linux, MacOS, and Android.
 ### Linux
 A udev rule is necessary on most Linux systems to grant access to this device. Execute the following on your system to add this rule.
 ```bash

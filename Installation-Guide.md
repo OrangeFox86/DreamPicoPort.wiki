@@ -32,6 +32,13 @@ Why is this important for a commercial application? Because I believe in robust 
 
 Note: VSYS is used in the above diagram to power the controllers, but VBUS may be used instead if you run into issues with powering jump packs. VBUS and VSYS may also be [safely shorted together](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-1-pico-datasheet.pdf?disposition=inline#%5B%7B%22num%22%3A23%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C115%2C695.106%2Cnull%5D).
 
+## Host Mode Tips
+
+- The LED on the W variants of the Pico board will not work with this project. On the standard Pico and Pico2 boards, the LED may be used for quick status - when connected to USB, it should remain on when no button is pressed on any controller and turn off once a button is pressed.
+- The included file [formatted_storage.bin](https://github.com/OrangeFox86/DreamPicoPort/raw/refs/heads/main/formatted_storage.bin) may be used to delete and format a VMU attached to a controller when this project is used in host mode. For example, rename this file vmu0.bin and copy to DC-Memory drive when a VMU is inserted into the upper slot of Player 1's controller.
+- A serial device shows up on the PC once attached - open serial terminal (BAUD and other settings don't matter), type `h`, and then press enter to see available instructions.
+- Using a powered USB hub may be helpful if the attached controllers are drawing too much power for your PC to handle
+
 ## OS Setup
 ### Linux
 A udev rule is necessary on most Linux systems to grant access to this device. Execute the following on your system to add this rule.
@@ -43,13 +50,6 @@ sudo udevadm trigger
 You may need to remove and reinsert the pico board after doing this. Try rebooting Linux if you continue to experience connection issues.
 ### All Other OSes
 No further setup is needed.
-
-## Host Mode Tips
-
-- The LED on the W variants of the Pico board will not work with this project. On the standard Pico and Pico2 boards, the LED may be used for quick status - when connected to USB, it should remain on when no button is pressed on any controller and turn off once a button is pressed.
-- The included file [formatted_storage.bin](https://github.com/OrangeFox86/DreamPicoPort/raw/refs/heads/main/formatted_storage.bin) may be used to delete and format a VMU attached to a controller when this project is used in host mode. For example, rename this file vmu0.bin and copy to DC-Memory drive when a VMU is inserted into the upper slot of Player 1's controller.
-- A serial device shows up on the PC once attached - open serial terminal (BAUD and other settings don't matter), type `h`, and then press enter to see available instructions.
-- Using a powered USB hub may be helpful if the attached controllers are drawing too much power for your PC to handle
 
 # For Client Mode
 Client mode is used to connect a PS4 controller to a Dreamcast. 

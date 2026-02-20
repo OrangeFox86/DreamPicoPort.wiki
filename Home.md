@@ -1,10 +1,5 @@
 Welcome to the DreamPicoPort wiki!
 
-DreamPicoPort is integrated with Flycast on Windows, MacOS, and Linux variants. The following links to custom Flycast binaries which integrates any connected controller & peripherals as well as provide hot swap capabilities.
-[Windows](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556290025)
-[MacOS](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556499154)
-[Linux](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556243331)
-
 Resources:
 - [Project README](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreampicoport-formally-dreamcastcontrollerusbpico)
 - [Installation Guide](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide)
@@ -14,3 +9,9 @@ Resources:
 - [Using Dreamcast Controllers on a PC](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-host-mode)
 - [Using DualShock 4 Controllers on a Dreamcast](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-client-mode)
 - [Maple Bus Implementation](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#maple-bus-implementation)
+
+
+DreamPicoPort is integrated with Flycast on Windows, MacOS, and Linux variants. The following links to custom Flycast binaries which integrates any connected controller & peripherals as well as provide hot swap capabilities. What are in official Flycast releases only support controller + VMU & vibration.
+- [Windows](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556290025)
+- [MacOS](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556499154)
+- [Linux](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556243331)

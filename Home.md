@@ -1,5 +1,10 @@
 Welcome to the DreamPicoPort wiki!
 
+DreamPicoPort is integrated with Flycast on Windows, MacOS, and Linux variants. The following links to custom Flycast binaries which integrates any connected controller & peripherals as well as provide hot swap capabilities.
+[Windows](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556290025)
+[MacOS](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556499154)
+[Linux](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556243331)
+
 Resources:
 - [Project README](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreampicoport-formally-dreamcastcontrollerusbpico)
 - [Installation Guide](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide)

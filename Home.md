@@ -12,6 +12,6 @@ Resources:
 
 ## Custom Flycast Builds
 DreamPicoPort is integrated with Flycast on Windows, MacOS, and Linux variants. The following download links provide custom Flycast binaries which integrates any connected controller & peripherals as well as provide hot swap capabilities. What is deployed in official Flycast releases only support controller + VMU & vibration.
-- [Windows](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556290025)
+- [Windows](https://github.com/Tails86/flycast/actions/runs/23677337872/artifacts/6156219493)
 - [MacOS](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556499154)
-- [Linux](https://github.com/Tails86/flycast/actions/runs/22142318129/artifacts/5556243331)
+- [Linux](https://github.com/Tails86/flycast/actions/runs/23677337872/artifacts/6156198927)

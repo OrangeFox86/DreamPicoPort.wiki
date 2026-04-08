@@ -1,4 +1,4 @@
-**The shop is temporarily shut down. Please check back April 15, 2026. Thank you for your understanding.**
+**This online shop is no longer accepting orders. It was too much responsibility for me, and I'd like to focus on software development. I'm sorry for the inconvenience.**
 
 I created a [shop](https://orange-fox.square.site) for those who don't have the skill/resources/time to build their own device. This page is a quick start guide for those products. All software and designs are open-source under the [MIT license](https://github.com/OrangeFox86/DreamPicoPort/blob/main/LICENSE.md).
 

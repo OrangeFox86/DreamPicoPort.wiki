@@ -13,8 +13,7 @@ The host mode configuration requires a Dreamcast controller socket. You may harv
 ## Simple Configuration
 This simple configuration directly ties the GPIO to the connected Dreamcast controller. This makes things more accessible to DIYers, but it has some drawbacks:
 - This is insufficient fault protection for faulty/invalid firmware or faulty controllers
-- The RP2040/RP2350 doesn't have over-voltage tolerant inputs, so accidental shorting to the 5V line will cause damage
-- Hot-swapping should be avoided
+- The RP2040/RP2350 doesn't have over-voltage tolerant I/O, so accidental shorting to the 5V line will cause damage
 
 In the unlikely event that the pico is destroyed due to a fault, you know how to fix it yourself because you built it, and the pico is relatively cheap. This is why I believe this simple configuration is just fine for DIYers. The resistors could even be omitted to make the implementation even more simple.
 

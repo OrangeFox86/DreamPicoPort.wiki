@@ -1,6 +1,6 @@
 Welcome to the DreamPicoPort wiki!
 
-Resources:
+## Resources:
 - [Project README](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreampicoport-formally-dreamcastcontrollerusbpico)
 - [Installation Guide (for use with Flycast)](https://github.com/OrangeFox86/DreamPicoPort/wiki/*-Host-Mode-Installation-Guide-(for-use-with-Flycast))
 - [HowTo: DreamPicoPort + Flycast](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support)

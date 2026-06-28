@@ -30,7 +30,7 @@ Why is this important for a commercial application? Because I believe in robust 
 - The included file [formatted_storage.bin](https://github.com/OrangeFox86/DreamPicoPort/raw/refs/heads/main/formatted_storage.bin) may be used to reformat VMU memory by writing it through the `VMU Memory` tab of the [settings page](https://orangefox86.github.io/DreamPicoPort/webusb/).
 - A serial device shows up on the PC once attached - open serial terminal (BAUD and other settings don't matter), type `h`, and then press enter to see available instructions.
 - Using an externally-powered USB hub may be helpful if the attached controllers are drawing too much power for your PC to handle. External power supply should be rated with at least 1 Amp (at 5 V).
-    - I have had issues with 3rd-party jump packs which were fixed after I opened them up and replaced faulty electrolytic capacitors and re-flowed cold solder joints
+    **- If you still have issues with jump pack inserted, the jump pack's electrolytic capacitor may need to be replaced** - I have had issues with the cheap NAKI jump packs
 
 ## OS Setup
 General support is confirmed for use with Windows, Linux, MacOS, and Android.

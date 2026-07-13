@@ -18,4 +18,4 @@ DreamPicoPort is integrated with Flycast on Windows, MacOS, and Linux variants. 
 
 This custom build is developed under branch: https://github.com/Tails86/flycast/tree/custom-dpp-build
 
-(last updated: July 2, 2026)
+(last updated: July 12, 2026)

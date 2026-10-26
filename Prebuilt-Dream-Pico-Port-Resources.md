@@ -22,6 +22,6 @@ See [here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-w
 ## Emulator Support
 There is currently only emulator support on Windows, macOS, and Linux. Android support is still under development. No other OS support is currently planned.
 
-[Hollycast](https://github.com/OrangeFox86/Hollycast): Full integration with hot-swap capabilities and complete support for all connected controllers and peripherals.
+[Hollycast](https://github.com/OrangeFox86/Hollycast): Full integration with hot-swap capabilities and complete support for all connected controllers and peripherals except for lightguns.
 
 [Flycast](https://github.com/flyinghead/flycast): Integrated support specifically for controllers, VMUs, and vibration output.

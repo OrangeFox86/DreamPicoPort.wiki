@@ -10,12 +10,9 @@ Welcome to the DreamPicoPort wiki!
 - [Using DualShock 4 Controllers on a Dreamcast](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-client-mode)
 - [Maple Bus Implementation](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#maple-bus-implementation)
 
-## Custom Flycast Builds
-DreamPicoPort is integrated with Flycast on Windows, MacOS, and Linux variants. The following download links provide custom Flycast binaries which integrates any connected controller & peripherals as well as provide hot swap capabilities. What is deployed in official Flycast releases only support controller + VMU & vibration.
-- [Windows](https://github.com/OrangeFox86/DreamPicoPort/releases/download/v1.2.4/_flycast-windows.zip)
-- [MacOS](https://github.com/OrangeFox86/DreamPicoPort/releases/download/v1.2.4/_flycast-macos.zip)
-- [Linux](https://github.com/OrangeFox86/DreamPicoPort/releases/download/v1.2.4/_flycast-linux.zip)
+## Emulator Support
+There is currently only emulator support on Windows, macOS, and Linux. Android support is still under development. No other OS support is currently planned.
 
-This custom build is developed under branch: https://github.com/Tails86/flycast/tree/custom-dpp-build
+[Hollycast](https://github.com/OrangeFox86/Hollycast): Full integration with hot-swap capabilities and complete support for all connected controllers and peripherals.
 
-(last updated: July 12, 2026)
+[Flycast](https://github.com/flyinghead/flycast): Integrated support specifically for controllers, VMUs, and vibration output.

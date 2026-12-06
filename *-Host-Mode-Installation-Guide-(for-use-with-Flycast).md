@@ -49,11 +49,12 @@ No further setup is needed.
 
 Each [release](https://github.com/OrangeFox86/DreamPicoPort/releases) will contain multiple uf2 files as described below. Please note that the LED will not be functional if any of the W variants of the hardware is used.
 
-| Binary  | Hardware Mode | Compatibility | Notes |
+| Binary  | Compatibility | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **host.uf2** | Host | pico, pico-w, and RP2040-Zero |  |
-| **zero_host.uf2** | Host | RP2040-Zero | Host mode configuration similar to the above, but default `C` outputs are moved to gpio 2 & 3, and default `D` outputs are moved to gpio 4 & 5 |
-| **pico2_host.uf2** | Host | pico2 and pico2-w |  |
+| **host.uf2** | pico, pico-w, and RP2040-Zero |  |
+| **zero_host.uf2** | RP2040-Zero | Similar to the above, but default `C` outputs are moved to gpio 2 & 3, and default `D` outputs are moved to gpio 4 & 5 |
+| **pico2_host.uf2** | pico2, pico2-w, and RP2350-Zero |  |
+| **pico2_zero_host.uf2** | RP2350-Zero | Similar to the above, but default `C` outputs are moved to gpio 2 & 3, and default `D` outputs are moved to gpio 4 & 5 |
 
 # Loading the UF2 Binary
 
